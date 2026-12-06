@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meu Perfil</title>
+
+<style>
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#6a11cb,#2575fc);
+    font-family:Arial,sans-serif;
+}
+
+.card{
+    background:#ffffff15;
+    backdrop-filter:blur(15px);
+    padding:30px;
+    border-radius:25px;
+    text-align:center;
+    color:white;
+    width:320px;
+}
+
+.avatar{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    object-fit:cover;
+    border:4px solid white;
+}
+
+.btn{
+    display:block;
+    margin:12px 0;
+    padding:15px;
+    color:white;
+    text-decoration:none;
+    background:#ffffff20;
+    border-radius:15px;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+    background:#ffffff35;
+}
+</style>
+</head>
+<body>
+
+<div class="card">
+    <img src="avatar.jpg" class="avatar">
+
+    <h1>Seu Nome</h1>
+    <p>Bem-vindo ao meu perfil</p>
+
+    <a class="btn" href="https://discord.gg/seulink">🎮 Discord</a>
+    <a class="btn" href="https://instagram.com/seuuser">📸 Instagram</a>
+    <a class="btn" href="https://tiktok.com/@seuuser">🎵 TikTok</a>
+</div>
+
+</body>
+</html>
