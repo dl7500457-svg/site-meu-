@@ -73,11 +73,21 @@ body::before{
 }
 
 .container{
-    width:90%;
-    max-width:450px;
-    margin:auto;
-    text-align:center;
-    padding:20px;
+    position:relative;
+}
+
+.container::before{
+    content:'';
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,0.45);
+    border-radius:20px;
+    z-index:0;
+}
+
+.container *{
+    position:relative;
+    z-index:1;
 }
 
 h1{
